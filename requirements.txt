@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+psutil
+httpx
+pydantic
+streamlit
+pandas
+requests
+websockets
+pytest
+pytest-cov
